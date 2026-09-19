@@ -47,8 +47,8 @@ https://raw.githubusercontent.com/RUBIKOF/Mihon-Extensions-RBK/main/index.pb
 <!-- RBK_EXTENSIONS_TABLE_START -->
 | Extensión | Cobertura | Versión | Actualización |
 |---|---|---|---|
-| E-Hentai | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
-| HentaiEnvy | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
+| E-Hentai | 🌐 Multi-idioma | 1.6.2 | 19/09/2026 |
+| HentaiEnvy | 🌐 Multi-idioma | 1.6.2 | 19/09/2026 |
 | HentaiEra | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
 | HentaiRun | 🌐 Multi-idioma | 1.6.1 | 27/08/2026 |
 | Hitomi | 🌐 Multi-idioma | 1.6.2 | 26/08/2026 |
@@ -57,7 +57,7 @@ https://raw.githubusercontent.com/RUBIKOF/Mihon-Extensions-RBK/main/index.pb
 | Porn Comic | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
 | SexKomix2 | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
 | Simply-Hentai | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
-| DoujinHentai | 🇪🇸 Español | 1.6.1 | 26/08/2026 |
+| DoujinHentai | 🇪🇸 Español | 1.6.2 | 19/09/2026 |
 | HManga | 🇪🇸 Español | 1.6.1 | 26/08/2026 |
 | TMOHentai | 🇪🇸 Español | 1.6.2 | 31/08/2026 |
 | Toonx | 🇪🇸 Español | 1.6.1 | 31/08/2026 |
