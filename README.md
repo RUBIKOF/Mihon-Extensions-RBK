@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/RUBIKOF/Mihon-Extensions-RBK/main/index.pb
 | Naisho | 🌐 Multi-idioma | 1.6.1 | 31/08/2026 |
 | Porn Comic | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
 | SexKomix2 | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
-| Simply-Hentai | 🌐 Multi-idioma | 1.6.1 | 26/08/2026 |
+| Simply-Hentai | 🌐 Multi-idioma | 1.6.2 | 24/10/2026 |
 | DoujinHentai | 🇪🇸 Español | 1.6.2 | 19/09/2026 |
 | HManga | 🇪🇸 Español | 1.6.1 | 26/08/2026 |
 | TMOHentai | 🇪🇸 Español | 1.6.2 | 31/08/2026 |
