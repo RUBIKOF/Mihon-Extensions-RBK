@@ -4,10 +4,10 @@
  </a>
 
 [![Mihon](https://img.shields.io/badge/MIHON-EXTENSIONS-2f80ed?style=for-the-badge)](https://mihon.app/)
-[![Extensions](https://img.shields.io/badge/EXTENSIONS-17-22c55e?style=for-the-badge)](https://github.com/RUBIKOF/Mihon-Extensions-RBK/releases)
+[![Extensions](https://img.shields.io/badge/EXTENSIONS-19-22c55e?style=for-the-badge)](https://github.com/RUBIKOF/Mihon-Extensions-RBK/releases)
 [![Adult](https://img.shields.io/badge/CONTENT-18%2B-e11d48?style=for-the-badge)](#-aviso)
 
-**17 extensiones · múltiples idiomas · actualizaciones desde Mihon**
+**19 extensiones · múltiples idiomas · actualizaciones desde Mihon**
 
 </div>
 
@@ -47,6 +47,7 @@ https://raw.githubusercontent.com/RUBIKOF/Mihon-Extensions-RBK/main/index.pb
 <!-- RBK_EXTENSIONS_TABLE_START -->
 | Extensión | Cobertura | Versión | Actualización |
 |---|---|---|---|
+| 3Hentai | 🌐 Multi-idioma | 1.6.3 | 24/12/2026 |
 | E-Hentai | 🌐 Multi-idioma | 1.6.2 | 19/09/2026 |
 | HentaiClap | 🌐 Multi-idioma | 1.6.1 | 22/12/2026 |
 | HentaiEnvy | 🌐 Multi-idioma | 1.6.3 | 22/12/2026 |
@@ -61,6 +62,7 @@ https://raw.githubusercontent.com/RUBIKOF/Mihon-Extensions-RBK/main/index.pb
 | Simply-Hentai | 🌐 Multi-idioma | 1.6.2 | 24/10/2026 |
 | DoujinHentai | 🇪🇸 Español | 1.6.2 | 19/09/2026 |
 | HManga | 🇪🇸 Español | 1.6.1 | 26/08/2026 |
+| lHentai | 🇪🇸 Español | 1.6.1 | 24/12/2026 |
 | TMOHentai | 🇪🇸 Español | 1.6.2 | 31/08/2026 |
 | Toonx | 🇪🇸 Español | 1.6.1 | 31/08/2026 |
 | VerMangasPorno | 🇪🇸 Español | 1.6.1 | 31/08/2026 |
